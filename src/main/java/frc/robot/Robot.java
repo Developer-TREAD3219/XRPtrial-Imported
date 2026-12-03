@@ -88,9 +88,9 @@ public class Robot extends TimedRobot {
   @Override
   public void testInit() {
     // Cancels all running commands at the start of test mode.
-    CommandScheduler.getInstance().cancelAll();
-    SiriDisplayExample siriCommand = new SiriDisplayExample();
-    siriCommand.schedule();
+    // CommandScheduler.getInstance().cancelAll();
+    // SiriDisplayExample siriCommand = new SiriDisplayExample();
+    // siriCommand.schedule();
 
     //LineSensorReadout lineSensorCommand = new LineSensorReadout();
     //lineSensorCommand.schedule();

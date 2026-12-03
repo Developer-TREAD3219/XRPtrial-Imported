@@ -70,8 +70,8 @@ public class RobotContainer {
     // CODE ADDED and does NOT work - SHOW KYLE
     // Schedule the SensorReadout command to run repeatedly
     // CommandScheduler.getInstance().schedule(sensorReadout);
-    m_DistanceSensor.printValues();
-    m_LineSensor.printValues();
+    // m_DistanceSensor.printValues();
+    // m_LineSensor.printValues();
   }
 
   /**
