@@ -70,8 +70,8 @@ public class RobotContainer {
     // CODE ADDED and does NOT work - SHOW KYLE
     // Schedule the SensorReadout command to run repeatedly
     // CommandScheduler.getInstance().schedule(sensorReadout);
-    m_DistanceSensor.printValues();
-    m_LineSensor.printValues();
+    // m_DistanceSensor.printValues();
+    // m_LineSensor.printValues();
   }
 
   /**
@@ -103,13 +103,13 @@ public class RobotContainer {
         .onTrue(new InstantCommand(() -> m_arm.setAngle(ArmConstants.ArmNegative), m_arm))
         .onFalse(new InstantCommand(() -> m_arm.setAngle(ArmConstants.ArmResting), m_arm));
 
-    JoystickButton joystickYButton = new JoystickButton(m_controller, 3);
-    joystickYButton
-        .onTrue(new InstantCommand(() -> m_LineSensor.printValues(), m_LineSensor));
-
     // Joystick button X to run SiriDisplayExample command
     JoystickButton joystickXButton = new JoystickButton(m_controller, 3);
     joystickXButton.onTrue(new SiriDisplayExample());
+
+    JoystickButton joystickYButton = new JoystickButton(m_controller, 4);
+    joystickYButton
+        .onTrue(new InstantCommand(() -> m_LineSensor.printValues(), m_LineSensor));
 
     // Setup SmartDashboard options
     m_chooser.setDefaultOption("Auto Routine Distance", new AutonomousDistance(m_drivetrain));
